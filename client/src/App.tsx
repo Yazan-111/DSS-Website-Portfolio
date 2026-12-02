@@ -7,20 +7,19 @@ export default function App() {
     <>
       <main className="relocation-page" lang="ar" dir="rtl">
         <section className="relocation-card" aria-labelledby="relocation-title">
-          <span className="relocation-badge">عنوان جديد، أهلًا بك</span>
-          <h1 id="relocation-title">انتقل موقعي إلى عنوان جديد</h1>
+          <h1 id="relocation-title">
+            <span>مرحبًا بك، لقد تم نقل</span>
+            <span>صفحة مشروع <bdi dir="ltr">DSS</bdi> إلى</span>
+            <span>موقعي الشخصي</span>
+          </h1>
           <p className="relocation-description">
             يسعدني استقبال زيارتك في موقعي الشخصي الجديد، حيث تجد نبذة عني وأعمالي وطرق التواصل معي.
           </p>
           <a className="relocation-button" href={personalWebsite}>
-            زيارة موقعي الشخصي
-            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+            زر موقعي الشخصي
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M17 17 7 7M7 17V7h10" />
             </svg>
-          </a>
-          <p className="relocation-note">يمكنك حفظ الرابط الجديد للرجوع إليه لاحقًا</p>
-          <a className="relocation-url" href={personalWebsite} dir="ltr">
-            yazanalqahtani.vercel.app
           </a>
         </section>
       </main>
