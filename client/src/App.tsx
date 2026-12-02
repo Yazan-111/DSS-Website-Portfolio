@@ -1,6 +1,6 @@
 import { Analytics } from "@vercel/analytics/react";
 
-const personalWebsite = "https://my-personal-website-neon-five.vercel.app/";
+const personalWebsite = "https://yazanalqahtani.vercel.app/";
 
 export default function App() {
   return (
@@ -20,7 +20,7 @@ export default function App() {
           </a>
           <p className="relocation-note">يمكنك حفظ الرابط الجديد للرجوع إليه لاحقًا</p>
           <a className="relocation-url" href={personalWebsite} dir="ltr">
-            my-personal-website-neon-five.vercel.app
+            yazanalqahtani.vercel.app
           </a>
         </section>
       </main>
